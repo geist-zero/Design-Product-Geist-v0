@@ -1,0 +1,24 @@
+{
+  "productPath": "Product",
+  "parent": null,
+  "stages": {
+    "bind": { "status": "pending", "approved": false },
+    "research": { "status": "pending", "approved": false },
+    "defineProblem": { "status": "pending", "approved": false },
+    "exploreSolutions": { "status": "pending", "approved": false },
+    "spec": { "status": "pending", "approved": false },
+    "sync": { "status": "pending", "approved": false }
+  },
+  "workflow": { "completed": false },
+  "platformsInScope": [],
+  "subFeatures": [],
+  "oversized": false,
+  "flowBatches": [],
+  "decompositionStack": [],
+  "links": {
+    "jiraEpic": "",
+    "jiraStories": [],
+    "confluenceSpec": "",
+    "flowSlug": ""
+  }
+}

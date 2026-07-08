@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "product": "[product-name]",
+  "mode": "adopt-existing",
+  "figmaFileKey": "",
+  "agentRules": [
+    "Read this file before composing or building in Figma — do not recreate components that already exist in the adopted file.",
+    "Every entry maps to a real component node in the existing product Figma file.",
+    "New components are additions via a gated addendum, placed where the existing library lives.",
+    "productPending lists components a flow needs that do NOT yet exist — G26 blocks hi-fi until empty for in-scope items."
+  ],
+  "adopted": [],
+  "productPending": []
+}

@@ -1,0 +1,20 @@
+{
+  "sessionType": "product",
+  "variant": "geist-v0",
+  "productPath": "Product",
+  "stages": {
+    "adapt": {
+      "status": "pending",
+      "approved": false,
+      "connectSources": { "done": false, "approved": false },
+      "reconProduct": { "done": false, "approved": false },
+      "reconDesign": { "done": false, "approved": false },
+      "materialize": { "done": false, "approved": false },
+      "adoptFigma": { "done": false, "approved": false }
+    }
+  },
+  "features": {},
+  "workflow": { "completed": false, "closedBy": null, "closedAt": null },
+  "decompositionStack": [],
+  "links": { "jira": "", "confluence": "", "figma": "", "codeRepo": "" }
+}

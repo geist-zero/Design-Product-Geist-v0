@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "product": "[product-name]",
+  "generatedAt": "",
+  "lastReconciled": "",
+  "sources": {
+    "jira": {
+      "baseUrl": "",
+      "projectKey": "",
+      "epicLinkFieldId": "",
+      "storyPointsFieldId": "",
+      "issueTypeHierarchy": [],
+      "statuses": [],
+      "connected": false
+    },
+    "confluence": {
+      "baseUrl": "",
+      "spaceKey": "",
+      "homePageId": "",
+      "connected": false
+    },
+    "figma": {
+      "fileKey": "",
+      "url": "",
+      "mode": "adopt-existing",
+      "connected": false
+    },
+    "code": {
+      "repoPath": "",
+      "vcsRemote": "",
+      "commit": ""
+    }
+  },
+  "agentRules": [
+    "Read sync/SOURCE-SYNC.md before any cross-source operation.",
+    "sync-reconcile reports drift; it never writes back. Write-back only via gated skills.",
+    "Never hard-code Jira customfield_* IDs — read them from sources.jira.",
+    "Record every gated external write here (refs + hash + lastReconciled).",
+    "Two-valid-option conflicts BLOCK per geist-02."
+  ],
+  "entities": []
+}

@@ -1,0 +1,18 @@
+{
+  "sessionType": "design",
+  "variant": "geist-v0",
+  "designPath": "Design",
+  "stages": {
+    "adapt": {
+      "status": "pending",
+      "approved": false,
+      "reconDesign": { "done": false, "approved": false },
+      "adoptFigma": { "done": false, "approved": false }
+    },
+    "flows": {}
+  },
+  "featureIntake": {},
+  "decompositionStack": [],
+  "paused": false,
+  "links": { "jira": "", "figma": "", "confluence": "" }
+}
