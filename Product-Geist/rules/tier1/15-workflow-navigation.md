@@ -39,7 +39,9 @@ product-feature-bind → product-feature-research-discovery → product-feature-
 design-heuristic-review · design-a11y-audit · design-prototype-link
   · design-engineering-handoff · design-asset-export
 ```
-Never auto-chained. Bare `approved` after `design-flow-handoff` still routes to `product-refresh-design-handoff`; the operator invokes any of these explicitly before closing. Blocker/major findings route to `update-with`.
+Never auto-chained. Bare `approved` after `design-flow-handoff` still routes to `product-refresh-design-handoff`; the operator invokes any of these explicitly before closing.
+
+**G9:** critical/major findings with `blocksForward` → **`update-with`** first (disposition + Surface coverage per `Design-Geist/rules/tier2/findings-disposition-and-dependency-reopen.md`). Resume the held quality skill or Product close only after the queue is cleared. Jira timing for schedule/eng-verify: `rules/tier2/jira-structure.md` § Quality findings → Jira timing.
 
 ## Hard rules (G-Nav)
 
@@ -50,6 +52,7 @@ Never auto-chained. Bare `approved` after `design-flow-handoff` still routes to 
 5. `sync-reconcile` is a utility — it reports; it never auto-runs a write-back skill. `sync-push` / `design-sync-push` perform gated write-back only after REVIEW.
 6. Batched epic: after a batch closes and batches remain, continue the next batch's Design sub-flow in the same epic — not a new bind.
 7. Cross-cutting quality skills (`design-heuristic-review`, `design-a11y-audit`, `design-prototype-link`, `design-engineering-handoff`, `design-asset-export`) and `update-with` are optional and operator-invoked — never auto-chained, and they do not alter the mandatory `design-flow-handoff → product-refresh-design-handoff` close spine.
+8. **G9:** open `blocksForward` Design/Product locks after quality → next is `update-with` (or hold); do not close / unblock eng until cleared (or majors accepted residual).
 
 ## Decomposition (G-Dec)
 

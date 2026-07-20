@@ -17,6 +17,7 @@ Auto-fix only clear errors (typos, stale references to resolved content). **BLOC
 - Does every external entity have a ledger row? Any duplicate of an entity in `knowledge-map.md`?
 - Do Jira/Confluence writes follow `source-conventions.md`?
 - Any Figma-vs-code token mismatch outstanding?
+- **G9 quality lens** (when quality disposition exists): open critical `blocksForward` Design/Product locks block Product close / eng unblock; schedule/eng-verify rows propose Jira Dependencies / Blocked by per `rules/tier2/jira-structure.md` § Quality findings → Jira timing (`Design-Geist/rules/tier2/findings-disposition-and-dependency-reopen.md`).
 
 BLOCKED → resolve with the operator before REVIEW BLOCK.
 

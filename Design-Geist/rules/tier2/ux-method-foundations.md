@@ -63,7 +63,7 @@ When principles conflict, document the trade-off at REVIEW — do not silently p
 
 1. Visibility of system status · 2. Match system–real world · 3. User control & freedom · 4. Consistency & standards · 5. Error prevention · 6. Recognition over recall · 7. Flexibility & efficiency · 8. Aesthetic & minimalist · 9. Recognize/recover from errors · 10. Help & documentation.
 
-Severity: blocker / major / minor / cosmetic. Blocker/major findings reopen the earliest affected flow step and may trigger `update-with`.
+Severity: critical / major / minor / cosmetic. Critical/major findings require a **Findings disposition** (class, Surface, blocksForward) per `rules/tier2/findings-disposition-and-dependency-reopen.md` (**G9**) and reopen the earliest affected flow step via `update-with` when class is `reopen-design` / `product-lock`.
 
 ### Usability testing
 

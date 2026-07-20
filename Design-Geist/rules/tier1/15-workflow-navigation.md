@@ -30,13 +30,16 @@ design-heuristic-review · design-a11y-audit · design-prototype-link
 ```
 These never auto-chain and never substitute for the mandatory `product-refresh-design-handoff` close. Gated write-back: `design-sync-push`.
 
+**G9 (when quality runs):** open critical/major findings with `blocksForward` → primary next is **`update-with`**, not eng handoff or Product close. See `rules/tier2/findings-disposition-and-dependency-reopen.md`.
+
 ## Hard rules (G-Nav)
 
 1. **Never** auto-continue Design → Design after `design-flow-handoff` — next is always `product-refresh-design-handoff`. Design does not start another flow or close the workflow. Optional cross-cutting quality skills are operator-invoked, not auto-chained, and still hand back to the Product close.
-2. G25: no Figma MCP before the scope's sketches are approved (applies to mockups, responsive, and any quality skill that annotates Figma).
-3. G26: no hi-fi Figma before in-scope components exist in the registry.
-4. New scope discovered mid-flow rounds back to Product — Design does not expand the epic.
-5. Platform-specific behavior (breakpoints, touch targets, asset densities, motion norms) comes only from `sync/platform-profile.md` — never an assumed stack.
+2. **G9:** if the operator ran `design-heuristic-review` / `design-a11y-audit` and disposition has open `blocksForward` Design/Product locks, next is **`update-with`** (or hold) — do **not** continue to `design-engineering-handoff` / `product-refresh-design-handoff` until cleared (or majors accepted residual).
+3. G25: no Figma MCP before the scope's sketches are approved (applies to mockups, responsive, and any quality skill that annotates Figma).
+4. G26: no hi-fi Figma before in-scope components exist in the registry.
+5. New scope discovered mid-flow rounds back to Product — Design does not expand the epic.
+6. Platform-specific behavior (breakpoints, touch targets, asset densities, motion norms) comes only from `sync/platform-profile.md` — never an assumed stack.
 
 ## Decomposition (G-Dec)
 

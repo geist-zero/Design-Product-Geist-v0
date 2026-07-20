@@ -23,6 +23,7 @@
 | Gate | Definition |
 |------|------------|
 | **ADAPT (design)** | `stages.adapt.reconDesign.approved` + `adoptFigma.approved` |
+| **G9** | Findings disposition & dependency reopen — critical/major heuristic **or** a11y findings require **Surface coverage** (in-scope platform-profile surfaces) and a **Findings disposition** table per `rules/tier2/findings-disposition-and-dependency-reopen.md`. `reopen-design` / `product-lock` → `update-with` across named flows/surfaces; open `blocksForward` holds eng handoff / Product close; eng-verify listed **by surface** with Jira Dependencies / Blocked by. Enforced at `design-heuristic-review`, `design-a11y-audit`, `update-with`, `design-engineering-handoff` |
 | **G25** | local sketches approved before any Figma MCP for the scope (`13-local-sketch-first.md`) |
 | **G26** | in-scope components exist in registry `adopted[]` (no `productPending`) before hi-fi |
 | **G-Etq** | conventions + figma-map + registry read before any Figma write |

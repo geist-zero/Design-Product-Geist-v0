@@ -18,6 +18,15 @@
 - Keep spec text in Confluence; put a remote link on the issue.
 - Never touch issues outside the current epic's scope.
 
+## Quality findings → Jira timing (G9)
+
+When optional quality skills (`design-heuristic-review`, `design-a11y-audit`) produce disposition rows with class `roadmap-schedule` or `eng-verify` (see `Design-Geist/rules/tier2/findings-disposition-and-dependency-reopen.md`):
+
+1. Prefer **linking** existing eng Stories under the epic — use a discovered link type for **Blocked by** / Dependencies (`link-issues`). Do **not** create a new issue per finding.
+2. Put finding IDs + Surfaces in the Story description/Summary only when needed for traceability; the quality md under `Design/flows/[flowSlug]/quality/` remains the disposition SSOT.
+3. `counsel-legal` rows may keep eng Stories blocked until counsel clears — do not weaken Design disclaimer surfaces to clear the finding.
+4. Never hard-code `customfield_*`; never spam a board column for Phase-C-style quality rows.
+
 ## BLOCK conditions (geist-02)
 
 - Required field (Epic Link/parent) unresolved → BLOCK.

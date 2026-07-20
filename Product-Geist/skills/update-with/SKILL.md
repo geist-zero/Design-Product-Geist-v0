@@ -14,7 +14,7 @@ description: >-
 
 **Artifact paths:** `rules/tier1/12-artifact-paths.md` (Product) and `Design-Geist/rules/tier1/12-artifact-paths.md` (Design). Log to the touched domain's `sessions/*/accumulated-knowledge.md`.
 
-**Shared:** `rules/tier1/10-session-and-gates.md`, `Design-Geist/rules/tier1/10-session-and-gates.md`, `rules/tier1/source-update-etiquette.md`, `rules/tier2/platform-profile.md`, `rules/tier2/engineering-requirements.md`, `rules/tier2/design-work-requirements.md`, `../../sync/SOURCE-SYNC.md`. Figma: `Design-Geist/sync/FIGMA-SYNC.md`.
+**Shared:** `rules/tier1/10-session-and-gates.md`, `Design-Geist/rules/tier1/10-session-and-gates.md`, `rules/tier1/source-update-etiquette.md`, `rules/tier2/platform-profile.md`, `rules/tier2/engineering-requirements.md`, `rules/tier2/design-work-requirements.md`, `rules/tier2/jira-structure.md` (§ Quality findings → Jira timing), `Design-Geist/rules/tier2/findings-disposition-and-dependency-reopen.md` (**G9**), `../../sync/SOURCE-SYNC.md`. Figma: `Design-Geist/sync/FIGMA-SYNC.md`.
 
 ## Lifecycle boundary
 
@@ -50,11 +50,13 @@ If details were given, parse target + change + source. Otherwise output and WAIT
 What would you like to update?
 1. Scope: product / feature / design-flow / feature-linked?
 2. Target: which artifact or topic? (e.g. "feature-spec.md", "platform scope", "tokens", "a component", "wireframes")
-3. Feedback source: operator decision, stakeholder review, new research, heuristic/a11y finding?
+3. Feedback source: operator decision, stakeholder review, new research, heuristic/a11y finding (G9 disposition ID)?
 4. Change: what specifically needs to change?
 ```
 
 Map the target to the **earliest** artifact in the dependency chain that must change. When platform scope changes, cascade `sync/platform-profile.md` (add/confirm row) → `feature-spec.md` `## Platform tasks` → Jira stories.
+
+**G9 quality-finding scope:** when feedback cites heuristic/a11y disposition rows, reopen **all** named flows/surfaces in the disposition (not a single slug). Do **not** start `product-feature-bind` solely to remediate quality findings.
 
 ## Phase 3 — Impact analysis (WAIT)
 
@@ -95,7 +97,7 @@ Proceed? (yes / modify scope / cancel)
 | **Screens / flow** | Re-open the earliest affected `stages.flows.[slug].*` step |
 
 6. **Figma revisions:** re-classify per `Design-Geist/sync/FIGMA-SYNC.md`; cascade container → symbol → variants → screens from the earliest affected layer; G25 two-phase applies.
-7. **Quality-finding reopen:** blocker/major heuristic or a11y findings reopen the earliest affected flow step.
+7. **Quality-finding reopen (G9):** critical/major heuristic or a11y findings with class `reopen-design` / `product-lock` reopen the earliest affected step(s); cascade across **every** `[flowSlug]` / surface named in disposition; clear or update `crossCutting.findingsQueue[]` statuses; for `roadmap-schedule` / `eng-verify` propose Jira Dependencies / Blocked by per `rules/tier2/jira-structure.md` (no issue spam).
 8. Do not create new folders; append-only `accumulated-knowledge.md`.
 
 ## Figma review
@@ -134,11 +136,12 @@ STOP until the operator replies.
 ## Completion report
 
 ### Next skill
-Resume the pipeline, or run `sync-push` / `design-sync-push` if the operator deferred Phase 5. Reconcile drift anytime with `sync-reconcile`.
+- After G9 backfill: resume the **held** quality skill (`design-heuristic-review` / `design-a11y-audit` / `design-engineering-handoff`) when its `blocksForward` queue is cleared; otherwise `product-refresh-design-handoff` to close.
+- Or run `sync-push` / `design-sync-push` if the operator deferred Phase 5. Reconcile drift anytime with `sync-reconcile`.
 
 ### Where you are
-- Utility: update-with complete — artifacts cascaded under `[scope]`.
-- Docs: [`GEIST-WORKFLOW.md`](../../../GEIST-WORKFLOW.md) · [`OPERATOR-GUIDE.md`](../../OPERATOR-GUIDE.md)
+- Utility: update-with complete — artifacts cascaded under `[scope]` (G9 reopen when applicable).
+- Docs: [`GEIST-WORKFLOW.md`](../../../GEIST-WORKFLOW.md) · [`OPERATOR-GUIDE.md`](../../OPERATOR-GUIDE.md) · [`Design-Geist/rules/tier2/findings-disposition-and-dependency-reopen.md`](../../../Design-Geist/rules/tier2/findings-disposition-and-dependency-reopen.md)
 
 ### Optional paths
 - Per-feature `update-with` when a product-level change flags feature folders.
